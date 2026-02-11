@@ -1,0 +1,23 @@
+{
+  "name": "t38",
+  "version": "1.0.0",
+  "description": "Repositorio de clase",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joniemc/T38.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/joniemc/T38/issues"
+  },
+  "homepage": "https://github.com/joniemc/T38#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
